@@ -1,0 +1,1 @@
+O projeto pretende criar um sistema de caronas para o CEFET-MG.
