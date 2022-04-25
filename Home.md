@@ -1,1 +1,16 @@
-O projeto pretende criar um sistema de caronas para o CEFET-MG.
+# Projeto "Conversor de Braille"
+
+**Nome:**
+
+**Missão/Objetivo: Disponibilizar um sistema que possibilite a tradução de textos e equações químicas para braille.**
+
+**Integrantes: Arthur Gustavo Mendes Ferreira, Gustavo Alvarenga Ribeiro Carvalho, João Quaresma Crisóstomo, Luisa Clara de Paula Lara Silva, Pedro Henrique Alves de Abreu, Tainá Isabela Queiroz Drumond**
+
+**Orientador(a):** Prof. Michelle Hanne
+
+## Descrição Geral e Escopo da Solução Tecnológica
+
+* [[Requisitos Funcionais e Não-Funcionais]]
+* [[Usuários e Sistemas Externos]]
+* [[Interfaces de Usuário]]
+* [[Benefícios e Limites da Solução Tecnológica]]
