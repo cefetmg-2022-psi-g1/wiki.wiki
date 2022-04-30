@@ -1,10 +1,10 @@
 # Projeto "Conversor de Braille"
 
-**Nome: Conversor de Braille**
+**Nome:** Conversor de Braille
 
-**Missão/Objetivo: Disponibilizar um sistema que possibilite a tradução de textos e equações químicas para braille.**
+**Missão/Objetivo:**  Disponibilizar um sistema que possibilite a tradução de textos e equações químicas para braille.
 
-**Integrantes: Arthur Gustavo Mendes Ferreira, Gustavo Alvarenga Ribeiro Carvalho, João Quaresma Crisóstomo, Luisa Clara de Paula Lara Silva, Pedro Henrique Alves de Abreu, Tainá Isabela Queiroz Drumond**
+**Integrantes:** Arthur Gustavo Mendes Ferreira, Gustavo Alvarenga Ribeiro Carvalho, João Quaresma Crisóstomo, Luisa Clara de Paula Lara Silva, Pedro Henrique Alves de Abreu, Tainá Isabela Queiroz Drumond
 
 **Orientador(a):** Prof. Michelle Hanne
 
