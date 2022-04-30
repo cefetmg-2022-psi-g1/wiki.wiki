@@ -1,6 +1,6 @@
 # Projeto "Conversor de Braille"
 
-**Nome:**
+**Nome: Conversor de Braille**
 
 **Missão/Objetivo: Disponibilizar um sistema que possibilite a tradução de textos e equações químicas para braille.**
 
