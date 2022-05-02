@@ -23,6 +23,10 @@
 ## Leiaute sugerido
 > Esboço da interface [nome da interface II]
 
+## Campos
+|#| Nome | Descrição | Valores válidos | Tipo | Restrições |
+|:-:|:-|:-|:-|:-|:-|			
+|1| Busca | Recebe um elemento químico a ser buscado | Caracteres alfanuméricos | Texto | 20 caracteres |
 
 ## Comandos
 |#| Nome | Ação | Restrições |
