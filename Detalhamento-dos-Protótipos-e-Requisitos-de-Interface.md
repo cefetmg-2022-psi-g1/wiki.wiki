@@ -16,5 +16,34 @@
 |1| Traduzir | Converte o texto do campo input para Braille e mostra no output | Apenas disponível se houver texto no input |		
 |2| Output arquivos | Output que baixa arquivo com o texto traduzido | Apenas disponível se houver texto no output |
 |3| Alto contraste | Comando que transforma as cores do site para Alto Contraste | Não se aplica |
-|4| Menu | Comando que mostra o menu com informações sobre o site | Não se aplica |
+|4| Menu | Comando que mostra o menu com informações sobre o site, ajuda e fale conosco| Não se aplica |
+
+# Interface de usuário [Documentação - Mostra de elementos químicos]
+
+## Leiaute sugerido
+> Esboço da interface [nome da interface II]
+
+
+## Comandos
+|#| Nome | Ação | Restrições |
+|:-:|:-|:-|:-|
+|1| Botão do elemento químico | Mostra em Braille a representação do elemento químico | Não se aplica |
+
+# Interface de usuário [Sobre o projeto]
+
+## Leiaute sugerido
+> Esboço da interface [nome da interface III]
+
+## Campos
+|#| Nome | Descrição | Valores válidos | Tipo | Restrições |
+|:-:|:-|:-|:-|:-|:-|			
+|1| Fale conosco | Permite que o usuário fale com os desenvolvedores | Caracteres alfanuméricos | Texto | 300 caracteres |
+
+## Comandos
+|#| Nome | Ação | Restrições |
+|:-:|:-|:-|:-|
+|1| Quem somos nós? | Mostra os desenvolvedores da aplicação | Não se aplica |	
+|2| Ajuda | Mostra um tutorial sobre a página | Não se aplica |				
+			
+
 
