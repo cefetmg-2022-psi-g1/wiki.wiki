@@ -2,7 +2,7 @@
 |#| Benefício|
 |:-:|:-|
 |1| Possibilita que alunos com deficiência visual tenham inclusão no processo de ensino de química e outras disciplinas.|
-|2| Facilita a tradução e aprendizado de Braille para videntes que auxiliam deficientes visuais.|
+|2| Facilita a tradução e aprendizado de Braile para videntes que auxiliam deficientes visuais.|
 |3| Colabora com a produção de materiais didáticos inclusivos para deficientes visuais. |
 
 # Limites da Solução Tecnológica
