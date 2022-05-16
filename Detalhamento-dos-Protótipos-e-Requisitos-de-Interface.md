@@ -8,8 +8,6 @@
 > Esboço da interface [Principal com o menu aberto]
 ![image](https://user-images.githubusercontent.com/70491757/168578370-304179de-3ad0-47ab-a1df-f7038cf18c3d.png)
 
-
-
 ## Campos
 |#| Nome	| Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|			
@@ -29,6 +27,7 @@
 
 ## Leiaute sugerido
 > Esboço da interface [Documentação - Mostra de elementos químicos]
+![image](https://user-images.githubusercontent.com/70491757/168579612-c84d5b20-7a48-4048-8444-b335184bd8e6.png)
 
 ## Campos
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
