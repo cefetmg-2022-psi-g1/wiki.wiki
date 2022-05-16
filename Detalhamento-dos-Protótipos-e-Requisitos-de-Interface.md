@@ -2,6 +2,7 @@
 
 ## Leiaute sugerido
 > Esboço da interface [Principal]
+![image](https://user-images.githubusercontent.com/70491757/168577350-985ce626-4157-4506-87d3-66e16f625229.png)
 
 ## Campos
 |#| Nome	| Descrição | Valores válidos | Tipo | Restrições |
