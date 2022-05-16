@@ -1,7 +1,7 @@
 # Interface de usuário [Principal]
 
 ## Leiaute sugerido
-> Esboço da interface [nome da interface I]
+> Esboço da interface [Principal]
 
 ## Campos
 |#| Nome	| Descrição | Valores válidos | Tipo | Restrições |
@@ -21,7 +21,7 @@
 # Interface de usuário [Documentação - Mostra de elementos químicos]
 
 ## Leiaute sugerido
-> Esboço da interface [nome da interface II]
+> Esboço da interface [Documentação - Mostra de elementos químicos]
 
 ## Campos
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
@@ -36,7 +36,7 @@
 # Interface de usuário [Sobre o projeto]
 
 ## Leiaute sugerido
-> Esboço da interface [nome da interface III]
+> Esboço da interface [Sobre o projeto]
 
 ## Campos
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
