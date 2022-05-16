@@ -3,6 +3,12 @@
 ## Leiaute sugerido
 > Esboço da interface [Principal]
 ![image](https://user-images.githubusercontent.com/70491757/168577350-985ce626-4157-4506-87d3-66e16f625229.png)
+> Esboço da interface [Principal com teclado]
+![image](https://user-images.githubusercontent.com/70491757/168578259-ec5fd1fb-0a0f-454f-adb8-4876aa393d57.png)
+> Esboço da interface [Principal com o menu aberto]
+![image](https://user-images.githubusercontent.com/70491757/168578370-304179de-3ad0-47ab-a1df-f7038cf18c3d.png)
+
+
 
 ## Campos
 |#| Nome	| Descrição | Valores válidos | Tipo | Restrições |
