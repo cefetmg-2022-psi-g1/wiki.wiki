@@ -10,6 +10,7 @@
 | 6 | RF06 - Criar conta  | Opção de criar conta no sistema para salvar traduções.  |
 | 7 | RF07 - Gerar arquivo para impressão de Braile | Gerar arquivo compatível com impressora de Braile. |
 | 8 | RF08 - Reconhecimento de imagem | Funcionalidade de reconhecimento de imagem e conversão para texto a ser traduzido. |
+| 9 | RF09 - Desenhar elemento químico | O sistema deve permitir que o usuário desenhe moléculas químicas em um quadro. |
 
 # Requisitos Não-Funcionais
 
