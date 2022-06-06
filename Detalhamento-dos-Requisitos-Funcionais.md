@@ -4,7 +4,7 @@
 ## Descrição em Alto Nível dos Casos de Uso
 |#| Código e Nome | Descrição |
 |:-:|:-|:-|
-| 1 | CSU01 - Conversor via texto | meu pau na sua mao |
+| 1 | CSU01 - Conversor via texto | meu pau nao ta na sua mao |
 | 2 | CSU02 - Nome |  |
 | 3 | CSU03 - Nome |  |
 
