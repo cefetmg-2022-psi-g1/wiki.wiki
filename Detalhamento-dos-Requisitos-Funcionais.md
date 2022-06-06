@@ -37,4 +37,21 @@
 > Extensões: <br>
 > 1a - Se o texto digitado não estiver no formato e-mail, pedir um e-mail válido <br>
 > 2a - Se a senha informada diferir dos requisitos solicitados para uma senha, pedir uma senha válida <br>
-> 3a - Se a transcrição da senha diferir da senha do campo anterior, informar que as senhas não são iguais e pedir que o usuário a redigite
+> 3a - Se a transcrição da senha diferir da senha do campo anterior, informar que as senhas não são iguais e pedir que o usuário a redigite <br>
+
+## Detalhamento Essencial do Caso de uso - Desenhar elemento químico
+> Precondições:
+
+> Fluxo normal: <br>
+> 1 - O usuário invés de digitar a molécula poderia fazer ela pelos recursos que seriam dados para ela, através do teclado virtual <br>
+> 2 - O usuário poderia arrastar para diferentes posições por exemplo as ligações, ajustando qual seria a posição correta dela <br>
+> 3 - Após terminar o desenho o usuário clicará em traduzir <br>
+> 4 - O sistema traduz o texto digitado e o exibe na caixa de saída <br>
+> 5 - O usuário pode copiar o texto traduzido <br>
+
+> Extensões: <br>
+> 1a - O usuário só poderá desenhar a partir dos recursos dados no teclado digital do sistema  <br>
+> 2a - O sistema verifica se o texto digitado está dentro do limite de caracteres <br>
+> 3a - O sistema verifica se existem caracteres inválidos no texto digitado <br>
+> 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf
+
