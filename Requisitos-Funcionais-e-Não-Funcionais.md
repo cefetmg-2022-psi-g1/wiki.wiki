@@ -16,7 +16,7 @@
 |#| Código -  Nome do Requisito | Descrição do Requisito|
 |:-:|:-|:-|
 | 1 | RNF01 - Disponibilidade  | O sistema deve ter 99% de disponibilidade.  |
-| 2 | RNF02 - Limite no tamanho de arquivos recebidos  | O tamanho máximo dos arquivos enviados pelo usuário deve ser 500mb. |
-| 3 | RNF03 - Limite no tamanho de arquivos gerados  | O tamanho máximo dos arquivos gerados pela aplicação deve ser 1gb.  |
-| 4 | RNF04 - Tempo de tradução | A tradução de cada byte não deve levar mais que 300ms para ser feita. |
-| 5 | RNF05 - Utilizar Ajax na tradução  | A tradução pela entrada do teclado deve ser feita byte a byte, utilizando Ajax para atualizá-la a cada mudança na entrada do usuário.  |
+| 2 | RNF02 - Limite no tamanho de arquivos recebidos  | O usuário deve ser capaz de enviar arquivos com tamanho máximo de 70mb. |
+| 3 | RNF03 - Limite no tamanho de arquivos gerados  | O sistema deve gerar arquivos com tamanho máximo de 200mb.  |
+| 4 | RNF04 - Tempo de tradução | O sistema deve traduzir cada byte em um limite de 300ms. |
+| 5 | RNF05 - Utilizar Ajax na tradução  | O sistema deve realizar a tradução da entrada do teclado byte a byte, utilizando Ajax para atualizá-la a cada mudança na entrada do usuário.  |
