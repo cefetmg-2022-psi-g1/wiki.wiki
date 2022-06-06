@@ -11,17 +11,17 @@
 ## Campos
 |#| Nome	| Descrição | Valores válidos | Tipo | Restrições |
 |:-:|:-|:-|:-|:-|:-|			
-|1| Input | Input que recebe o texto a ser traduzido| Caracteres da tabela ASCII | Texto | 10⁶ caracteres |
-|2| Output| Output que mostra a saída do texto traduzido| Caracteres da tabela ASCII | Texto | Apenas texto Braille |
-|3| Input arquivos | Input que recebe arquivos a serem traduzidos | Arquivos tipo texto | Arquivo | .pdf, .txt, .docx |
+|1| Caixa de entrada | Recebe o texto a ser traduzido | Caracteres da tabela ASCII | Texto | 10⁶ caracteres |
+|2| Caixa de saída | Mostra a saída do texto traduzido | Caracteres da tabela ASCII | Texto | Apenas texto Braille |
+|3| Entrada de arquivos | Recebe arquivos a serem traduzidos | Arquivos tipo texto | Arquivo | .pdf, .txt, .docx |
 
 ## Comandos
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-|1| Traduzir | Converte o texto do campo input para Braille e mostra no output | Apenas disponível se houver texto no input |		
-|2| Output arquivos | Output que baixa arquivo com o texto traduzido | Apenas disponível se houver texto no output |
-|3| Alto contraste | Comando que transforma as cores do site para Alto Contraste | Não se aplica |
-|4| Menu | Comando que mostra o menu com informações sobre o site, ajuda e fale conosco| Não se aplica |
+|1| Traduzir | Converte o texto do campo input para Braille e mostra no output | Apenas disponível se houver texto na entrada |		
+|2| Output arquivos | Output que baixa arquivo com o texto traduzido | Apenas disponível se houver texto na saída |
+|3| Ajustar contraste | Comando que mostra o menu com informações sobre o site, ajuda e fale conosco | Não se aplica |
+|4| Visualizar menu | Comando que mostra o menu com informações sobre o site, ajuda e fale conosco | Não se aplica |
 
 # Interface de usuário [Documentação - Mostra de elementos químicos]
 
@@ -37,7 +37,7 @@
 ## Comandos
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
-|1| Botão do elemento químico | Mostra em Braille a representação do elemento químico | Não se aplica |
+|1| Mostrar todos elementos químicos | Mostra em Braille a representação do elemento químico | Não se aplica |
 
 # Interface de usuário [Sobre o projeto]
 
