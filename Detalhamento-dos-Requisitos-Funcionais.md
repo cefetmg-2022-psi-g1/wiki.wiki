@@ -9,7 +9,7 @@
 | 3 | CSU03 - Conversor via desenho | Desenha elemento químico e o converte para Braile |
 | 4 | CSU04 - Conversor de elementos químicos | O usuário converte elementos químicos para braile |
 
-## Detalhamento Essencial do Caso de uso CSU01 - Conversor via texto
+## Detalhamento Essencial do Caso de Uso CSU01 - Conversor via texto
 > Precondições:
 
 > Fluxo normal: <br>
@@ -24,7 +24,7 @@
 > 2b - O sistema verifica se existem caracteres inválidos no texto digitado <br>
 > 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf <br>
 
-## Detalhamento Essencial do Caso de uso CSU02 - Criar conta
+## Detalhamento Essencial do Caso de Uso CSU02 - Criar conta
 > Precondições:
 
 > Fluxo normal: <br>
@@ -40,7 +40,7 @@
 > 2a - Se a senha informada diferir dos requisitos solicitados para uma senha, pedir uma senha válida <br>
 > 3a - Se a transcrição da senha diferir da senha do campo anterior, informar que as senhas não são iguais e pedir que o usuário a redigite <br>
 
-## Detalhamento Essencial do Caso de uso CSU03 - Conversor via desenho
+## Detalhamento Essencial do Caso de Uso CSU03 - Conversor via desenho
 > Precondições: <br>
 > Já existir o conversor via texto <br>
 
@@ -57,7 +57,7 @@
 > 3a - O sistema verifica se existem caracteres inválidos no texto digitado <br>
 > 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf <br>
 
-## Detalhamento Essencial do Caso de uso CSU04 - Conversor de elementos químicos
+## Detalhamento Essencial do Caso de Uso CSU04 - Conversor de elementos químicos
 > Precondições: 
 
 > Fluxo normal: <br>
