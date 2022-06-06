@@ -5,7 +5,7 @@
 |#| Código e Nome | Descrição |
 |:-:|:-|:-|
 | 1 | CSU01 - Conversor via texto | O usuário converte um texto para Braille |
-| 2 | CSU02 - Nome |  |
+| 2 | CSU02 - Criar conta | O usuário cria uma conta no sistema |
 | 3 | CSU03 - Nome |  |
 
 ## Detalhamento Essencial do Caso de uso CSU01 - Conversor via texto
@@ -23,16 +23,18 @@
 > 2b - O sistema verifica se existem caracteres inválidos no texto digitado <br>
 > 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf <br>
 
-## Detalhamento Essencial do Caso de uso <NOME DO CASO DE USO>
+## Detalhamento Essencial do Caso de uso - Criar conta
 > Precondições:
 
 > Fluxo normal: <br>
-> ... <br>
-> ... <br>
-> ... <br>
-> ...
+> 1 - O usuário digita o seu e-mail <br>
+> 2 - O usuário digita sua nova senha de acesso <br>
+> 3 - O usuário digita novamente sua nova senha <br>
+> 4 - O usuário clica no botão “criar conta” <br>
+> 5 - Sistema cria conta <br>
+> 6 - O usuário é automaticamente logado em sua conta <br>
 
 > Extensões: <br>
-> ... <br>
-> ... <br>
-> ...
+> 1a - Se o texto digitado não estiver no formato e-mail, pedir um e-mail válido <br>
+> 2a - Se a senha informada diferir dos requisitos solicitados para uma senha, pedir uma senha válida <br>
+> 3a - Se a transcrição da senha diferir da senha do campo anterior, informar que as senhas não são iguais e pedir que o usuário a redigite
