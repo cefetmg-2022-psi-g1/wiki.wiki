@@ -40,7 +40,7 @@
 > 3a - Se a transcrição da senha diferir da senha do campo anterior, informar que as senhas não são iguais e pedir que o usuário a redigite <br>
 
 ## Detalhamento Essencial do Caso de uso - Desenhar elemento químico
-> Precondições:
+> Precondições: <br>
 > Já existir o conversor via texto <br>
 
 > Fluxo normal: <br>
