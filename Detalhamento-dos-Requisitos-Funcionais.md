@@ -23,7 +23,7 @@
 > 2b - O sistema verifica se existem caracteres inválidos no texto digitado <br>
 > 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf <br>
 
-## Detalhamento Essencial do Caso de uso - Criar conta
+## Detalhamento Essencial do Caso de uso CSU02 - Criar conta
 > Precondições:
 
 > Fluxo normal: <br>
@@ -39,7 +39,7 @@
 > 2a - Se a senha informada diferir dos requisitos solicitados para uma senha, pedir uma senha válida <br>
 > 3a - Se a transcrição da senha diferir da senha do campo anterior, informar que as senhas não são iguais e pedir que o usuário a redigite <br>
 
-## Detalhamento Essencial do Caso de uso - Desenhar elemento químico
+## Detalhamento Essencial do Caso de uso CSU03 - Desenhar elemento químico
 > Precondições: <br>
 > Já existir o conversor via texto <br>
 
