@@ -57,20 +57,22 @@
 > 3a - O sistema verifica se existem caracteres inválidos no texto digitado <br>
 > 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf <br>
 
-## Detalhamento Essencial do Caso de uso CSU03 - Desenhar elemento químico
-> Precondições: <br>
-> Já existir o conversor via texto <br>
+## Detalhamento Essencial do Caso de uso CSU04 - Conversor de elementos químicos
+> Precondições: 
 
 > Fluxo normal: <br>
-> 1 - O usuário invés de digitar a molécula poderia fazer ela pelos recursos que seriam dados para ela, através do teclado virtual <br>
-> 2 - O usuário poderia arrastar para diferentes posições por exemplo as ligações, ajustando qual seria a posição correta dela <br>
-> 3 - Após terminar o desenho o usuário clicará em traduzir <br>
-> 4 - O sistema traduz o texto digitado e o exibe na caixa de saída <br>
+> 1 - O usuário entra na aba elementos químicos do menu <br>
+> 2 - O usuário digita o elemento químico a ser traduzido <br>
+> 3 - O usuário clica no botão para traduzir <br>
+> 4 - O sistema traduz o texto digitado para braille e o exibe na caixa de saída <br>
 > 5 - O usuário pode copiar o texto traduzido <br>
 
 > Extensões: <br>
-> 1a - O usuário só poderá desenhar a partir dos recursos dados no teclado digital do sistema  <br>
+> 1a - O sistema mostra a tabela periódica atualizada <br>
+> 1b -  O usuário pode verificar a massa do elemento clicando em seu respectivo na tabela periódica <br>
 > 2a - O sistema verifica se o texto digitado está dentro do limite de caracteres <br>
-> 3a - O sistema verifica se existem caracteres inválidos no texto digitado <br>
-> 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf
+> 2b - O sistema verifica se existem caracteres inválidos no texto digitado <br>
+> 2c - O sistema verifica se o que digitado corresponde a um elemento químico <br>
+> 5a - O usuário pode fazer o download do texto traduzido em arquivo .pdf <br>
+
 
