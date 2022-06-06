@@ -2,15 +2,14 @@
 
 |#| Código -  Nome do Requisito | Descrição do Requisito|
 |:-:|:-|:-|
-| 1 | RF01 - Banco de dados  |Criar um banco de dados com os caracteres Braile correspondentes aos caracteres necessários.|
-| 2 | RF02 - Teclado de caracteres especiais | Disponibilizar um teclado com os caracteres especiais necessários para inserção do texto a ser traduzido. |
-| 3 | RF03 - Converter texto  |Receber um texto pela entrada do teclado e convertê-lo para texto em Braile.|
-| 4 | RF04 - Converter arquivos texto  | Receber um arquivo texto e convertê-lo para texto em Braile  (.txt, .pdf, etc).|
-| 5 | RF05 - Gerar PDF em Braile  | Disponibilizar a opção para o usuário fazer o download de um arquivo .pdf traduzido para Braile |
-| 6 | RF06 - Criar conta  | Opção de criar conta no sistema para salvar traduções.  |
-| 7 | RF07 - Gerar arquivo para impressão de Braile | Gerar arquivo compatível com impressora de Braile. |
-| 8 | RF08 - Reconhecimento de imagem | Funcionalidade de reconhecimento de imagem e conversão para texto a ser traduzido. |
-| 9 | RF09 - Desenhar elemento químico | O sistema deve permitir que o usuário desenhe moléculas químicas em um quadro. |
+| 1 | RF01 - Teclado de caracteres especiais | O sistema deve disponibilizar um teclado com os caracteres especiais necessários para inserção do texto a ser traduzido. |
+| 3 | RF02 - Converter texto | O sistema deve receber um texto pela entrada do teclado e convertê-lo para texto em Braille. |
+| 4 | RF03 - Converter arquivos texto  | O sistema deve receber um arquivo texto e convertê-lo para texto em Braille (.txt, .pdf, etc). |
+| 5 | RF04 - Gerar PDF em Braile  | O usuário deve ser capaz de criar conta no sistema para salvar suas traduções. |
+| 6 | RF05 - Criar conta  | Opção de criar conta no sistema para salvar traduções.  |
+| 7 | RF06 - Gerar arquivo para impressão de Braile | O sistema deve gerar arquivo compatível com impressora de Braille. |
+| 8 | RF07 - Reconhecimento de imagem | O sistema deve oferecer a funcionalidade de reconhecimento de imagem e conversão para texto a ser traduzido. |
+| 9 | RF08 - Desenhar elemento químico | O sistema deve permitir que o usuário desenhe moléculas químicas em um quadro. |
 
 # Requisitos Não-Funcionais
 
