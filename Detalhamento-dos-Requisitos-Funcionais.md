@@ -41,8 +41,7 @@
 > 3a - Se a transcrição da senha diferir da senha do campo anterior, informar que as senhas não são iguais e pedir que o usuário a redigite <br>
 
 ## Detalhamento Essencial do Caso de Uso CSU03 - Conversor via desenho
-> Precondições: <br>
-> Já existir o conversor via texto <br>
+> Precondições: 
 
 > Fluxo normal: <br>
 > 1 - O usuário invés de digitar a molécula poderia fazer ela pelos recursos que seriam dados para ela, através do teclado virtual <br>
