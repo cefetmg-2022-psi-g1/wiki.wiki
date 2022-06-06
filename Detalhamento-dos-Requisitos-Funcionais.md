@@ -4,10 +4,10 @@
 ## Descrição em Alto Nível dos Casos de Uso
 |#| Código e Nome | Descrição |
 |:-:|:-|:-|
-| 1 | CSU01 - Conversor via texto | O usuário converte um texto para Braille |
+| 1 | CSU01 - Conversor via texto | O usuário converte um texto para Braile |
 | 2 | CSU02 - Criar conta | O usuário cria uma conta no sistema |
-| 3 | CSU03 -  |  |
-| 4 | CSU04 - Conversor de elementos químicos | O usuário converte elementos químicos para braille |
+| 3 | CSU03 - Conversor via desenho | Desenha elemento químico e o converte para Braile |
+| 4 | CSU04 - Conversor de elementos químicos | O usuário converte elementos químicos para braile |
 
 ## Detalhamento Essencial do Caso de uso CSU01 - Conversor via texto
 > Precondições:
@@ -40,7 +40,7 @@
 > 2a - Se a senha informada diferir dos requisitos solicitados para uma senha, pedir uma senha válida <br>
 > 3a - Se a transcrição da senha diferir da senha do campo anterior, informar que as senhas não são iguais e pedir que o usuário a redigite <br>
 
-## Detalhamento Essencial do Caso de uso CSU03 - Desenhar elemento químico
+## Detalhamento Essencial do Caso de uso CSU03 - Conversor via desenho
 > Precondições: <br>
 > Já existir o conversor via texto <br>
 
@@ -55,7 +55,7 @@
 > 1a - O usuário só poderá desenhar a partir dos recursos dados no teclado digital do sistema  <br>
 > 2a - O sistema verifica se o texto digitado está dentro do limite de caracteres <br>
 > 3a - O sistema verifica se existem caracteres inválidos no texto digitado <br>
-> 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf
+> 4a - O usuário pode fazer o download do texto traduzido em arquivo .pdf <br>
 
 ## Detalhamento Essencial do Caso de uso CSU03 - Desenhar elemento químico
 > Precondições: <br>
