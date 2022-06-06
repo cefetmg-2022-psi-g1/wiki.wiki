@@ -41,6 +41,7 @@
 
 ## Detalhamento Essencial do Caso de uso - Desenhar elemento químico
 > Precondições:
+> Já existir o conversor via texto <br>
 
 > Fluxo normal: <br>
 > 1 - O usuário invés de digitar a molécula poderia fazer ela pelos recursos que seriam dados para ela, através do teclado virtual <br>
