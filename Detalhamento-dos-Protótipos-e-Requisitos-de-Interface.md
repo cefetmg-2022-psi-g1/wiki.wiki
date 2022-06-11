@@ -43,6 +43,7 @@
 
 ## Leiaute sugerido
 > Esboço da interface [Sobre o projeto]
+![image](https://user-images.githubusercontent.com/70491757/173204717-5c9d2b46-466b-4f6d-9c20-bd5877272dff.png)
 
 ## Campos
 |#| Nome | Descrição | Valores válidos | Tipo | Restrições |
