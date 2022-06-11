@@ -54,7 +54,29 @@
 |#| Nome | Ação | Restrições |
 |:-:|:-|:-|:-|
 |1| Quem somos nós? | Mostra os desenvolvedores da aplicação | Não se aplica |	
-|2| Ajuda | Mostra um tutorial sobre a página | Não se aplica |				
+|2| Ajuda | Mostra um tutorial sobre a página | Não se aplica |	
+
+# Interface de usuário [Login e cadastro]
+
+## Leiaute sugerido
+> Esboço da interface [Login e cadastro]
+![image](https://user-images.githubusercontent.com/70491757/173204784-786737d4-3cc2-431c-a596-31370970341e.png)
+
+## Campos
+|#| Nome | Descrição | Valores válidos | Tipo | Restrições |
+|:-:|:-|:-|:-|:-|:-|			
+|1| E-mail (Login) | Inserção do e-mail utilizado para fazer login | Formato de e-mail | Texto | 400 caracteres |
+|2| Senha (Login) | Inserção da senha utilizada para fazer login | Caracteres alfanuméricos | Texto | 100 caracteres |
+|3| E-mail (Cadastro) | Inserção do e-mail para realização do cadastro | Formato de e-mail | Texto | 400 caracteres |
+|4| Nome de usuário (Cadastro) | Inserção do nome de usuário para realização do cadastro | Caracteres alfanuméricos | Texto | 50 caracteres |
+|5| Senha (Cadastro) | Inserção da senha para realização do cadastro | Caracteres alfanuméricos | Texto | 100 caracteres |
+|6| Confirmar senha (Cadastro) | Confirmação da senha inserida anteriormente | Mesmo texto inserido no campo anterior. | Texto | 100 caracteres |
+
+## Comandos
+|#| Nome | Ação | Restrições |
+|:-:|:-|:-|:-|
+|1| Efetuar login | O sistema checa as informações no banco de dados e efetua o login do usuário | O usuário deve ter cadastro no sistema |	
+|2| Cadastrar | O sistema efetua o cadastro do usuário | Não se aplica |			
 			
 
 
