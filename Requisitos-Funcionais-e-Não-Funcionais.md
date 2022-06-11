@@ -10,6 +10,10 @@
 | 6 | RF06 - Gerar arquivo para impressão de Braile | O sistema deve gerar arquivo compatível com impressora de Braille. |
 | 7 | RF07 - Reconhecimento de imagem | O sistema deve oferecer a funcionalidade de reconhecimento de imagem e conversão para texto a ser traduzido. |
 | 8 | RF08 - Desenhar elemento químico | O sistema deve permitir que o usuário desenhe moléculas químicas em um quadro. |
+| 9 | RF09 - Exibir tabela periódica | O sistema deve exibir e converter todos os elementos da tabela periódica para Braile. |
+| 10 | RF10 - Contatar desenvolvedores | O sistema deve permitir que o usuário entre em contato com os desenvolvedores. |
+| 11 | RF11 - Tutorial | O sistema deve disponibilizar um tutorial de navegação. |
+| 12 | RF12 - Histórico | O sistema deve permitir que usuários logados tenham acesso ao seu histórico de traduções. |
 
 # Requisitos Não-Funcionais
 
