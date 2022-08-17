@@ -24,3 +24,13 @@
 ## Projeto Detalhado
 
 * [[Classes de Projeto do Sistema]]
+
+## Diagrama de Sequência - []
+
+### Fluxo Principal
+
+
+
+### Extensões
+
+
