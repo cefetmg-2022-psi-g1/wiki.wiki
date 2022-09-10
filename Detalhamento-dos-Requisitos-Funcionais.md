@@ -1,6 +1,6 @@
 # Detalhamento dos Requisitos Funcionais
 ## Diagrama de Casos de Uso (Diagrama de Contexto)
-> ![Diagrama dos casos de uso](https://user-images.githubusercontent.com/63165906/173341784-0dbc097c-dd35-4014-8767-7833ba62cc70.jpg)
+> ![Diagrama dos casos de uso](https://user-images.githubusercontent.com/63885146/189469284-3714263a-d5f0-4b1d-8b44-e3bdd6bdb212.png)
 
 ## Descrição em Alto Nível dos Casos de Uso
 |#| Código e Nome | Descrição |
